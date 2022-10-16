@@ -2,7 +2,7 @@
 
 0.5.0-alpha
 
-sasami氏の公開されている、[vscode用erabasic拡張機能](https://marketplace.visualstudio.com/items?itemName=sasami.erabasic)の私家改造です。
+sasami氏の公開されている、[vscode用erabasic拡張機能](https://github.com/sasami/vscode-erabasic)の私家改造です。
 
 インストール方法は`vscode vsix`でぐぐって
 
